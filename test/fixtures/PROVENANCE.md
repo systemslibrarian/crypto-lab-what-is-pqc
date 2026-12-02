@@ -41,7 +41,7 @@ This lab runs **ML-KEM-768 only**, so `mlkem768-acvp-subset.json` holds 16 of th
 
 | Group | Upstream `tgId` | Tests here | Of upstream |
 |---|---|---:|---:|
-| `keyGen` (ML-KEM-768) | 1 | 3 | 25 |
+| `keyGen` (ML-KEM-768) | 2 | 3 | 25 |
 | `encapsulation` (ML-KEM-768) | 2 | 3 | 25 |
 | `decapsulation` (ML-KEM-768) | 5 | 10 | 10 — all of them |
 

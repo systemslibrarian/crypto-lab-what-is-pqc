@@ -520,8 +520,10 @@ test.describe("the brief's hard rules, as tests", () => {
     // from it, which is the shape of a plausible-sounding falsehood.
     await fullText(page)
     const sizes = page.locator('#panel-sizes')
-    await expect(sizes).toContainText("It is not why today's deployments run both exchanges")
-    await expect(sizes).toContainText('a hedge against being wrong, not a fix for the size')
+    await expect(sizes).toContainText('if at least one exchange remains secure against the attacker')
+    await expect(sizes).toContainText('the protocol combines the secrets in a way that preserves that protection')
+    await expect(sizes).toContainText('X25519 alone cannot protect against a sufficiently capable quantum attacker')
+    await expect(sizes).toContainText('Running both costs extra bytes')
   })
 
   test('the harvest story records the encrypted bytes, not only the public values', async ({

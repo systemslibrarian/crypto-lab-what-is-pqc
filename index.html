@@ -323,13 +323,15 @@
             <a href="https://systemslibrarian.github.io/crypto-lab-downgrade-wire/" target="_blank" rel="noopener noreferrer">Downgrade Wire</a>.
           </p>
           <details class="learn-more">
-            <summary>It is not why today's deployments run both exchanges together</summary>
+            <summary>Why deployments run both exchanges together</summary>
             <p>
-              They do that to avoid betting everything on one assumption: ML-KEM is new, and if a
-              weakness were found in it, a session that also ran X25519 has not been lost. Running
-              both costs more bytes rather than saving them — it is a hedge against being wrong, not
-              a fix for the size.
+              A hybrid can preserve confidentiality if at least one exchange remains secure
+              against the attacker and the protocol combines the secrets in a way that preserves
+              that protection. If ML-KEM fails, X25519 can still help against a classical attacker,
+              but X25519 alone cannot protect against a sufficiently capable quantum attacker.
+              Running both costs extra bytes.
             </p>
+            <p><a href="https://www.rfc-editor.org/rfc/rfc9794.html#section-5" target="_blank" rel="noopener noreferrer">RFC 9794: hybrid security properties</a></p>
           </details>
         </section>
 
@@ -403,13 +405,14 @@
             That is the whole argument for moving before the machine arrives rather than after.
           </p>
           <details class="learn-more">
-            <summary>Which secrets this actually applies to</summary>
+            <summary>Which secrets need confidentiality for years</summary>
             <p>
-              It only bites for information that still matters years from now — a medical record,
-              the identity of a confidential source, research data under embargo — which is also
-              why "migrate everything immediately" is the wrong answer. What you actually need to
-              know is which of your secrets have a long life.
+              The story helps prioritize information that must remain confidential for years,
+              such as medical records or research under embargo. A migration plan also has to
+              account for signatures and authentication, implementation and testing, and the
+              time needed to update systems and partners.
             </p>
+            <p><a href="https://csrc.nist.gov/pubs/ir/8547/final" target="_blank" rel="noopener noreferrer">NIST guidance on the post-quantum transition</a></p>
           </details>
           <details class="learn-more">
             <summary>Where to go next, if you want to</summary>

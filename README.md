@@ -147,8 +147,8 @@ Three real failure modes, two of them visible on the page.
 
 - **The sizes break things that are not cryptography.** 1,184-byte keys and 1,088-byte
   ciphertexts do not fit where 32-byte ones did: single-packet handshakes, fixed-width database
-  columns, QR codes, embedded buffers. That is why hybrid deployments and negotiation-stripping
-  attacks are subjects at all. See
+  columns, QR codes, embedded buffers. A hybrid exchange adds more bytes, so it makes these
+  deployment constraints more important. See
   [Downgrade Wire](https://systemslibrarian.github.io/crypto-lab-downgrade-wire/) and
   [Hybrid Wire](https://systemslibrarian.github.io/crypto-lab-hybrid-wire/).
 
@@ -160,9 +160,10 @@ have picked. It is already carrying live traffic: hybrid X25519+ML-KEM-768 key a
 deployed in TLS 1.3 by major browsers and CDNs, and in SSH. Signal's PQXDH pairs X25519 with
 the same lattice idea, but its [specification](https://signal.org/docs/specifications/pqxdh/)
 gives CRYSTALS-KYBER-1024 — the pre-standard Kyber, not ML-KEM-768 — as its KEM example.
-Hybrid, not replacement — both exchanges run and their secrets are combined — precisely
-because ML-KEM is newer and the argument for it is "a different hard problem", not "a stronger
-lock".
+Hybrid key establishment combines secrets from both exchanges. As [RFC 9794 §5](https://www.rfc-editor.org/rfc/rfc9794.html#section-5)
+explains, confidentiality depends on a component remaining secure against the relevant
+attacker and a combiner that preserves that protection. X25519 by itself cannot provide
+confidentiality against a cryptographically relevant quantum computer.
 
 **Standards reviewed 15 November 2026:** the PQXDH specification (Revision 3, last updated
 2024-01-23) defines `pqkem` with the example "Crystals-Kyber-1024" and names
