@@ -197,10 +197,11 @@
           <div class="callout callout-rule">
             <span class="callout-icon" aria-hidden="true">!</span>
             <p>
-              <strong>It is not a stronger lock.</strong> It is a lock built on a different
-              problem. Nothing on this page will tell you post-quantum cryptography is stronger,
-              because that is not what changed — and it is the single most common thing people get
-              wrong about it.
+              <strong>It is not simply a stronger lock.</strong> PQC is designed to resist
+              attacks by both ordinary and quantum computers. It uses different mathematical
+              assumptions from RSA and elliptic-curve key exchange. A larger key or ciphertext
+              does not by itself establish security; compare the construction, its settings,
+              and the attacks being considered.
             </p>
           </div>
           <p class="start-row">
@@ -218,7 +219,9 @@
             Quantum computers exist. A quantum attack on the first exchange would need a much
             more capable one than any demonstrated so far. That is one reason to change.
             Current warnings also concern attacks using ordinary computers. The post-quantum
-            exchange uses a <em>different</em> hard problem. No comparable quantum shortcut is known for it.
+            exchange uses a <em>different</em> hard problem. The attack against the first type
+            of exchange does not automatically break the new one. Researchers still need to
+            study each construction and its settings.
           </p>
           <details class="learn-more">
             <summary>What the four panels below do, and the words they use</summary>
@@ -241,6 +244,15 @@
               </dd>
               <dt>Byte</dt>
               <dd>A unit of size. Nothing on this page asks you to do binary arithmetic.</dd>
+              <dt>ML-DSA</dt>
+              <dd>A post-quantum signature scheme: a private key signs a message and a public key
+                checks the signature. It is a different job from ML-KEM's shared-secret establishment.
+                See <a href="https://csrc.nist.gov/pubs/fips/204/final" target="_blank" rel="noopener noreferrer">FIPS 204</a>.</dd>
+              <dt>AES and SHA-2</dt>
+              <dd>AES uses a shared key to encrypt data; an authenticated mode such as AES-GCM
+                also detects tampering. SHA-2 computes a digest and does not encrypt data or,
+                on its own, authenticate its source. A complete protocol gives key establishment,
+                authentication, and data protection their separate roles.</dd>
               <dt>Authentication</dt>
               <dd>Checking <em>who</em> you are talking to. A separate job — see panel 4.</dd>
             </dl>
@@ -310,8 +322,10 @@
           </button>
           <div class="panel-after">
             <p>
-              No efficient quantum attack is known against ML-KEM-768. Both exchanges produce
-              32-byte secrets. Compare the messages they send in the next panel.
+              The <a href="https://cirg.org/statements/1/" target="_blank" rel="noopener noreferrer">CIRG assessment of 30 November 2026</a>
+              says the reported theoretical quantum attack costs much more for current standard settings
+              than attacks already considered. Both exchanges here produce 32-byte secrets; that equal output length
+              does not give them equal resistance to quantum attacks.
             </p>
             <details class="learn-more">
               <summary>Why these bytes are not panel 1's bytes</summary>
@@ -478,8 +492,9 @@
             </li>
             <li role="listitem">
               <strong>Not proved.</strong> That ML-KEM is secure. No lab can show that. What is
-              shown is that it does the same job, at a different size, on a problem the known
-              quantum shortcut does not apply to.
+              shown is that it establishes a shared secret with a different construction and message
+              size. A successful exchange or a match to test vectors does not establish resistance
+              to all attacks.
             </li>
           </ul>
           <details class="learn-more">
@@ -508,6 +523,9 @@
         <section class="card" id="further-reading" aria-labelledby="further-reading-title">
           <h2 id="further-reading-title">Further reading</h2>
           <ul class="link-list" role="list">
+            <li role="listitem"><a href="https://csrc.nist.gov/pubs/fips/203/final" target="_blank" rel="noopener noreferrer">FIPS 203: ML-KEM</a> and <a href="https://csrc.nist.gov/pubs/fips/204/final" target="_blank" rel="noopener noreferrer">FIPS 204: ML-DSA</a> — the primary standards for shared-secret establishment and signatures.</li>
+            <li role="listitem"><a href="https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.197-upd1.pdf" target="_blank" rel="noopener noreferrer">FIPS 197: AES</a>, <a href="https://csrc.nist.gov/pubs/fips/180-4/upd1/final" target="_blank" rel="noopener noreferrer">FIPS 180-4: secure hashes</a>, and <a href="https://csrc.nist.gov/projects/post-quantum-cryptography/faqs" target="_blank" rel="noopener noreferrer">NIST's PQC FAQ</a> — the distinct roles and quantum-attack considerations for symmetric cryptography.</li>
+            <li role="listitem"><a href="https://ceoeconomy.com/article/lattice-post-quantum-cryptography-explained-ml-kem-ml-dsa" target="_blank" rel="noopener noreferrer">CEO Economy: ML-KEM and ML-DSA explained</a> and <a href="https://ceoeconomy.com/article/aes-sha-symmetric-encryption-hashing-explained-quantum-grover" target="_blank" rel="noopener noreferrer">AES and SHA-2 explained</a> — secondary reading from 10 December 2026. The standards and original research above support the technical distinctions.</li>
             <li role="listitem"><a href="https://github.com/systemslibrarian/crypto-lab/blob/main/docs/curve-status-2026-12.md" target="_blank" rel="noopener noreferrer">Curve status · Dec 2026</a> — the shared dated text, official notices and reported claims. These sources stay available after you dismiss the notice.</li>
             <li role="listitem"><a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/" target="_blank" rel="noopener noreferrer">Chrome's December update</a> — why Chrome recommends old and new key methods together.</li>
             <li role="listitem"><a href="https://blog.ethereum.org/2026/12/06/bn254-security-warning" target="_blank" rel="noopener noreferrer">Ethereum Foundation's BN254 warning</a> — the named curve warning about attacks using ordinary computers.</li>

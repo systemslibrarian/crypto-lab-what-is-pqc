@@ -27,9 +27,10 @@ A browser demo that runs the same job twice: **X25519** (RFC 7748) and **ML-KEM-
 (FIPS 203). The two panels measure the key-agreement messages and show the secret each
 participant obtains. The lesson explains the different assumptions behind the exchanges.
 
-The point it exists to make is a correction. **Post-quantum cryptography is not stronger
-cryptography.** It is not a bigger lock. It rests on a *different hard problem*, because the
-problem behind the first exchange has a known quantum solution. Future quantum computers
+The point it exists to make is a correction. **Post-quantum cryptography is not simply a
+stronger lock.** It rests on a *different hard problem*, because the problem behind the first
+exchange has a known quantum solution. Security depends on the construction, its settings,
+and the attacks being considered. Future quantum computers
 are one reason to change. Current government, browser and Ethereum Foundation notices also
 call for action now. The December 2026 notice separates official actions from reporting and
 unnamed findings. A test checks that no sentence calls PQC stronger, including the sentences
@@ -57,6 +58,12 @@ news notice starts visible and can be dismissed; its source links stay in Furthe
 Four things may never move behind a summary and a claims test enforces it: the "not a stronger lock" rule, the teaching-demo line, the
 scope of the quantum claim, and the negative claim in exhibit 5. Progressive disclosure must not
 hide the qualifications that make an exhibit truthful.
+
+## Explanation sources reviewed 12 December 2026
+
+The beginner lesson now separates ML-KEM's shared-secret establishment, ML-DSA's signatures, AES data protection, and SHA-2 digests. It qualifies the blanket “no efficient attack” sentence using the [CIRG assessment of 30 November 2026](https://cirg.org/statements/1/): theoretical scaling improvements are distinct from practical attacks on the current standardized parameters. The no-maths beginner boundary and all measured exchange bytes remain intact.
+
+Primary references are [FIPS 203](https://csrc.nist.gov/pubs/fips/203/final), [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final), [FIPS 197](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.197-upd1.pdf), [FIPS 180-4](https://csrc.nist.gov/pubs/fips/180-4/upd1/final), and [NIST's PQC FAQ](https://csrc.nist.gov/projects/post-quantum-cryptography/faqs). The supplied CEO Economy explainers on [ML-KEM and ML-DSA](https://ceoeconomy.com/article/lattice-post-quantum-cryptography-explained-ml-kem-ml-dsa) and [AES and SHA-2](https://ceoeconomy.com/article/aes-sha-symmetric-encryption-hashing-explained-quantum-grover) are labeled secondary reading, with standards and original research supporting the technical wording.
 
 ## Exhibits
 
