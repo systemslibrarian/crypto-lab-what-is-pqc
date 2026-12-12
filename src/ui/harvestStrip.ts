@@ -61,10 +61,10 @@ export function createHarvestStrip(into: HTMLElement): HarvestStrip {
               'Both halves matter: the public values are what a future machine works on, and the ' +
               'encrypted traffic is what there is to read.',
           ]),
-          frame('Step 2 — the years in between', 'Nothing happens', [
-            'The recording sits on a disk. Not a word of it can be read, and nobody is trying ' +
-              'to. Waiting costs almost nothing, which is the part that makes this worth doing ' +
-              'at all.',
+          frame('Step 2 — the time in between', 'They keep the recording', [
+            'In this example, the recording sits on a disk without being read. The attacker ' +
+              'waits for a quantum computer that could solve the problem. This story does not ' +
+              'rule out other attacks before then.',
           ]),
           frame('Step 3 — if such a machine is built', 'They read this afternoon', [
             'It works out that afternoon’s shared secret from the public values on the disk, ' +

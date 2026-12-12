@@ -3,6 +3,24 @@
 **[Live demo](https://systemslibrarian.github.io/crypto-lab-what-is-pqc/)** · the Crypto Lab
 suite's way in to post-quantum cryptography, for someone who has never met any.
 
+## Curve status · Dec 2026
+
+Reviewed **12 December 2026**. This is news about rules and warnings. No attack method has been published in these announcements.
+
+**OFFICIAL ACTION**
+
+- **NSA · 2 December:** The U.S. government wants its National Security Systems to move to post-quantum protection sooner. Its checklist flags curves other than **P-384 and P-521** when used to agree on keys or sign messages. It also flags other methods. The two exceptions do not make those curves post-quantum. It names **RSA-3072 or P-384** for temporary use at the top of a trust chain. [NSA][nsa] · [checklist][nsa-pdf]
+- **Chrome · 3 December, clarified 11 December:** A certificate authority, or **CA**, helps a browser check who runs a website. From **15 March 2027**, Chrome plans to reject a website's trust chain if any CA in it uses **P-256**. This includes middle links in the chain. The rule applies to chains ending in Chrome's own root list. Affected sites will show a full-page warning. A website's own P-256 key is not blocked by this rule, though Chrome asks sites to change it. Private trust lists are excluded. A replacement chain must use other CA keys. Chrome prefers keys that meet the government's CNSA 1.0 rules. It recommends a **hybrid: old and new methods together** (X25519MLKEM768). It plans a new kind of certificate, called MTC, for early 2027. It names no specific finding behind this rule. [Chrome][chrome] · [scope][chrome-scope]
+- **Ethereum Foundation · 6 December:** It warns that **BN254**, a curve used by some privacy tools, should be treated as insecure even without quantum computers. It gives no attack method, cost, or security level. It says Ethereum's main network and ordinary wallets are unaffected. [Warning][ef]
+
+**REPORTED**
+
+The **New York Times** reported a weakness in a weaker form of curve cryptography on 7 December. It did not name the curve. The AI labs have not confirmed that detail. [Report][nyt] · [NYT article republished on 8 December][nyt-copy]
+
+**NOT NAMED**
+
+On **5 December**, **Anthropic and OpenAI** said tests of unreleased models found weaknesses in some internet cryptography. They did not name an affected curve or method. **secp256k1 and BLS12-381 are not named as affected curves in that statement or the Ethereum warning.** Not named does not mean proven protection. [Joint statement][joint]
+
 ## What It Is
 
 A browser demo that runs the same job twice: **X25519** (RFC 7748) and **ML-KEM-768**
@@ -11,11 +29,11 @@ participant obtains. The lesson explains the different assumptions behind the ex
 
 The point it exists to make is a correction. **Post-quantum cryptography is not stronger
 cryptography.** It is not a bigger lock. It rests on a *different hard problem*, because the
-problem today's keys use has a known quantum solution. That distinction is the single most
-common thing people get wrong about the subject, and getting it wrong leads to migrating the
-wrong things, in the wrong order, at the wrong time. So this lab never says "stronger" — and
-a test asserts that no sentence on the page does, including the sentences it generates at
-runtime.
+problem behind the first exchange has a known quantum solution. Future quantum computers
+are one reason to change. Current government, browser and Ethereum Foundation notices also
+call for action now. The December 2026 notice separates official actions from reporting and
+unnamed findings. A test checks that no sentence calls PQC stronger, including the sentences
+the page generates at runtime.
 
 Both primitives are real, from published implementations of published standards:
 [`@noble/post-quantum`](https://github.com/paulmillr/noble-post-quantum)'s ML-KEM-768 and
@@ -34,9 +52,9 @@ the change.
 per interaction, lives in memory, and is gone when the tab closes. **Not production crypto — a
 teaching demo.** The page says so on the page, not only here.
 
-**Reading load.** The long-form half of each panel sits behind a `<details>` summary, so arrival is
-about 1,850 words rather than the 2,300 the full text comes to. Four things may never move behind a
-summary and a claims test enforces it: the "not a stronger lock" rule, the teaching-demo line, the
+**Reading load.** The long-form half of each panel sits behind a `<details>` summary. The dated
+news notice starts visible and can be dismissed; its source links stay in Further reading.
+Four things may never move behind a summary and a claims test enforces it: the "not a stronger lock" rule, the teaching-demo line, the
 scope of the quantum claim, and the negative claim in exhibit 5. Progressive disclosure must not
 hide the qualifications that make an exhibit truthful.
 
@@ -107,10 +125,10 @@ hide the qualifications that make an exhibit truthful.
   about is usually "the handshake got 35 times bigger"; what this page shows is that the
   key-agreement messages did — 2,272 bytes against 64, with the arithmetic and a pair of
   to-scale bars beside it, and nothing said about a whole connection or about speed.
-- **Do NOT use it** to decide what to migrate. It deliberately holds no inventory, no timeline
-  and no recommendation; [PQ Chooser](https://systemslibrarian.github.io/crypto-lab-pq-chooser/)
-  and [Harvest Timeline](https://systemslibrarian.github.io/crypto-lab-harvest-timeline/) are
-  those labs.
+- **Do NOT use it** to decide what to migrate. It explains exchange behavior and summarizes
+  dated notices; it does not assess your systems or choose a migration plan.
+  [PQ Chooser](https://systemslibrarian.github.io/crypto-lab-pq-chooser/) and
+  [Harvest Timeline](https://systemslibrarian.github.io/crypto-lab-harvest-timeline/) cover those decisions.
 - **Do NOT use it** as a source for how ML-KEM works. It is the door, not the building. That is
   [Lattice Gentle](https://systemslibrarian.github.io/crypto-lab-lattice-gentle/) and
   [Kyber Vault](https://systemslibrarian.github.io/crypto-lab-kyber-vault/).
@@ -170,8 +188,11 @@ confidentiality against a cryptographically relevant quantum computer.
 CRYSTALS-KYBER-1024 in its worked parameter choice; it does not mention ML-KEM. This section
 previously listed PQXDH among the X25519+ML-KEM-768 deployments.
 
-X25519 (RFC 7748) remains everywhere and is not broken today. What it has is a known quantum
-solution, and traffic recorded today outlives the key that protected it.
+X25519 (RFC 7748) is the older method shown in this lesson. The December 2026 statements do
+not name it as the subject of the AI labs' findings. That is not a guarantee of protection.
+The harvest story illustrates one future quantum risk; it is not a claim that all present
+risks require quantum computers. Chrome recommends a hybrid: old and new methods together.
+This lab runs the exchanges separately for comparison and does not implement that hybrid.
 
 ## How to Run Locally
 
@@ -194,6 +215,13 @@ npm run test:mutation  # applies each recorded mutation and judges the kill
 
 `npm run test:mutation` needs a clean working tree: it archives `HEAD` into a temporary
 directory so a crash cannot strand an inverted condition in a file that also holds real work.
+
+## Further reading
+
+- [Curve status · Dec 2026](https://github.com/systemslibrarian/crypto-lab/blob/main/docs/curve-status-2026-12.md) — canonical notice, approved beginner wording, source links and verification notes. The in-page notice can be dismissed for the current page view; this link remains available.
+- [Chrome's December update][chrome] — CA-key scope and the recommendation to use old and new key methods together.
+- [Ethereum Foundation's BN254 warning][ef] — the official warning about a named curve used by some privacy tools.
+- [Anthropic and OpenAI's joint statement][joint] — no affected curve or algorithm named.
 
 ## Related Demos
 
@@ -281,3 +309,13 @@ The catalog card's **category** is assigned centrally too, and lives in the cata
 *One of the browser demos in the [Crypto Lab](https://crypto-lab.systemslibrarian.dev/) suite.*
 
 *"So whether you eat or drink or whatever you do, do it all for the glory of God." — 1 Corinthians 10:31*
+
+[nsa]: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/
+[nsa-pdf]: https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF
+[nsa-copy]: https://omb.report/downloads/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-national-security-systems-national-security-agency-central-security-service-press-relea/pdf
+[chrome]: https://blog.google/security/keeping-https-connections-safe-in-chrome/
+[chrome-scope]: https://groups.google.com/a/ccadb.org/g/public/c/E4M_IG6VT_o
+[ef]: https://blog.ethereum.org/2026/12/06/bn254-security-warning
+[nyt]: https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html
+[nyt-copy]: https://www.inquirer.com/news/nation-world/ai-national-security-break-encryption-elliptic-curve-cryptography-anthropic-openai-china-20261208.html
+[joint]: https://www.anthropic.com/news/joint-statement-cryptography

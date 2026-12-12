@@ -1,4 +1,5 @@
 import './style.css'
+import './ui/curveStatus.js'
 
 import { runPqExchange, viewPq, type PqExchange } from './exchange/mlkem.js'
 import type { AgreedSecret } from './exchange/types.js'

@@ -93,6 +93,27 @@ body {
   outline-offset: 4px;
 }
 
+.curve-status[hidden] {
+  display: none !important;
+}
+
+.curve-status-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.curve-status h3 {
+  margin: 1.25rem 0 0.5rem;
+  font-size: 1rem;
+}
+
+.curve-status li + li {
+  margin-top: 0.75rem;
+}
+
 /* Base element rules are scoped to #app, never global, so they cannot fight the
    always-dark shared top bar (§4.2). */
 #app p {
