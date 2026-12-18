@@ -502,10 +502,10 @@
             How much work would it take at the size we actually use? An <em>asymptotic</em>
             result can answer the first question and leave the second open.</p>
           <p>For example, <a href="https://github.com/anthropics/formal-math/blob/main/lattices/PaperDefs/P01/Cases.lean">Anthropic’s formal key recovery theorem</a>
-            covers a family modeled on the encryption inside ML-KEM. It requires a polynomial
-            degree of at least 536,870,912 and additional conditions on the modulus.
-            All three standard ML-KEM parameter sets use degree 256. That number counts
-            coefficients in one polynomial, not bits of security.</p>
+            covers a family modeled on the encryption inside ML-KEM. One size setting, called
+            the degree, must be at least 536,870,912 for this theorem to apply. There are other
+            requirements too. All three standard versions of ML-KEM use 256 for that same setting.
+            Those numbers measure size, not security in bits.</p>
           <p>The theorem gives no practical way to read this exchange. Being outside its
             scope also gives no guarantee against other attacks.
             <a href="https://systemslibrarian.github.io/crypto-lab-structure-lens/#level-2">Rebuild a tiny matrix in Structure Lens</a>
