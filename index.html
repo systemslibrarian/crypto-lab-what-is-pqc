@@ -498,6 +498,21 @@
             </li>
           </ul>
           <details class="learn-more">
+            <summary>Does a faster quantum algorithm break the exchange above?</summary>
+            <p>Ask two questions. How fast does the work grow as the problem gets bigger?
+              How much work would it take at the size we actually use? An <em>asymptotic</em>
+              result can answer the first question and leave the second open.</p>
+            <p>For example, <a href="https://github.com/anthropics/formal-math/blob/main/lattices/PaperDefs/P01/Cases.lean">Anthropic’s formal key recovery theorem</a>
+              covers a family modeled on the encryption inside ML-KEM. It requires a polynomial
+              degree of at least 536,870,912 and additional conditions on the modulus.
+              All three standard ML-KEM parameter sets use degree 256. That number counts
+              coefficients in one polynomial, not bits of security.</p>
+            <p>The theorem gives no practical way to read this exchange. Being outside its
+              scope also gives no guarantee against other attacks.
+              <a href="https://systemslibrarian.github.io/crypto-lab-structure-lens/#level-2">Rebuild a tiny matrix in Structure Lens</a>
+              to see what researchers mean by structure.</p>
+          </details>
+          <details class="learn-more">
             <summary>What is real, how it is checked, and what is left out</summary>
             <ul class="honesty-list" role="list">
               <li role="listitem">
