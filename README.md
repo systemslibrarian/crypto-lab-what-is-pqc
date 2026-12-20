@@ -59,6 +59,12 @@ Four things may never move behind a summary and a claims test enforces it: the "
 scope of the quantum claim, and the negative claim in exhibit 5. Progressive disclosure must not
 hide the qualifications that make an exhibit truthful.
 
+**Getting started.** No coding is needed. Both exchanges run when the page opens;
+students can use “Run it again with fresh values” in panels 1 and 2, then compare
+their message sizes. “Start with the first exchange” moves keyboard focus to
+panel 1, with its heading clear of the sticky header. Tab then reaches its run
+button. Linked sections leave room for the header when scrolling.
+
 ## Explanation sources reviewed 12 December 2026
 
 The beginner lesson now separates ML-KEM's shared-secret establishment, ML-DSA's signatures, AES data protection, and SHA-2 digests. It qualifies the blanket “no efficient attack” sentence using the [CIRG assessment of 30 November 2026](https://cirg.org/statements/1/): theoretical scaling improvements are distinct from practical attacks on the current standardized parameters. The no-maths beginner boundary and all measured exchange bytes remain intact.

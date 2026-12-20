@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test'
+import { assertThisLab } from './identity'
 
 import {
   boot,
@@ -54,6 +55,34 @@ for (const [name, viewport] of [
   ['390px phone', PHONE],
   ['320px, the WCAG 1.4.10 floor', NARROW],
 ] as const) {
+  test(`keyboard entry reaches the first exchange at ${name}`, async ({ page }) => {
+    await page.setViewportSize(viewport)
+    await page.emulateMedia({ reducedMotion: 'reduce' })
+    await assertThisLab(page)
+
+    await page.keyboard.press('Tab')
+    await expect(page.locator('a.cl-skip-link')).toBeFocused()
+    await page.keyboard.press('Enter')
+    await expect(page.locator('#app')).toBeFocused()
+
+    // Dismissing the notice returns focus to the student's starting action.
+    await page.locator('#curve-status-dismiss').click()
+    await expect(page.locator('#start-here')).toBeFocused()
+    await page.keyboard.press('Enter')
+    await expect(page.locator('#panel-classical')).toBeFocused()
+    await expect(page).toHaveURL(/#panel-classical$/)
+
+    const heading = await page.locator('#classical-title').boundingBox()
+    const header = await page.locator('.cl-topbar').boundingBox()
+    expect(heading).not.toBeNull()
+    expect(header).not.toBeNull()
+    expect(heading!.y).toBeGreaterThanOrEqual(header!.y + header!.height)
+
+    await page.keyboard.press('Tab')
+    await expect(page.locator('#classical-run')).toBeFocused()
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(viewport.width)
+  })
+
   test(`no WCAG A/AA violations at ${name}`, async ({ page }) => {
     const errors = watchPageErrors(page)
     await page.setViewportSize(viewport)

@@ -208,6 +208,11 @@
             <a class="btn btn-primary" id="start-here" href="#panel-classical">Start with the first exchange</a>
           </p>
           <p>
+            Start with panels 1 and 2, then compare their message sizes below. Both exchanges
+            have already run: use “Run it again with fresh values” to try another example.
+            No coding is needed.
+          </p>
+          <p>
             When two people want to keep something private, they first have to agree on a
             <strong>shared secret</strong> — bytes both of them end up holding — even though
             everything they send each other can be read by anyone in between. That secret is not
@@ -276,7 +281,7 @@
              doing the same job, which is the whole argument against "stronger".
              Any visual that made the ML-KEM panel look heavier or safer would be
              making the claim this lab exists to refuse. -->
-        <section class="card exchange" id="panel-classical" aria-labelledby="classical-title">
+        <section class="card exchange" id="panel-classical" aria-labelledby="classical-title" tabindex="-1">
           <div class="panel-head">
             <p class="panel-step">Panel 1 · Classical method · X25519</p>
             <h2 id="classical-title">Two people agree on a secret, in the open</h2>
