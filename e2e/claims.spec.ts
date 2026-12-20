@@ -553,11 +553,13 @@ test.describe("the brief's hard rules, as tests", () => {
     page,
   }) => {
     await boot(page)
-    // Quantum computers exist. What does not exist is one big enough to undo
-    // X25519, and the page has to say which it means.
+    // Keep hardware reliability and the practical security threshold distinct.
     const text = await fullText(page)
     expect(text).toContain('Quantum computers exist today')
-    expect(text).toContain('Q-Day')
+    expect(text).toContain('fault-tolerant quantum computer')
+    expect(text).toContain('too small or too slow')
+    expect(text).toContain('Q-Day is when a quantum computer can break')
+    expect(text).toContain('gives us no date for Q-Day')
     expect(text).toContain('No one has publicly demonstrated that capability')
     expect(text).toContain('AES encryption and SHA-256 hashing face different risks')
     expect(text).not.toMatch(/computer that does not exist yet/i)

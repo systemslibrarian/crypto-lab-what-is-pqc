@@ -69,12 +69,12 @@ Primary references are [FIPS 203](https://csrc.nist.gov/pubs/fips/203/final), [F
 
 1. **Two people agree on a secret, in the open** — a real X25519 exchange. Rae and Dev each
    publish one value and each combine it with something they never sent; both end up holding the
-   same 32 bytes. Then the sentence that does the work: a quantum computer large enough to take
-   what crossed the wire and work out the secret is expected to be able to, and no such machine
-   has been built. Quantum computers exist; that one does not. No Shor, no period finding, no
-   factoring — the link to
-   [Shor](https://systemslibrarian.github.io/crypto-lab-shor/) is there for a reader who wants
-   the mechanism.
+   same 32 bytes. Quantum computers already exist. Fault tolerance lets a machine control
+   errors as it computes. A reliable machine may still lack the capacity or speed to finish
+   a particular job. **Q-Day** means it can compromise a deployed public-key system at real
+   key sizes in a practical time. No public demonstration has reached that milestone.
+   The demo runs on an ordinary computer. Follow the link to
+   [Shor](https://systemslibrarian.github.io/crypto-lab-shor/) for the mechanism.
 
 2. **The same thing, on a different hard problem** — a real ML-KEM-768 encapsulation and
    decapsulation. Rae publishes a key, Dev seals a box to it, Rae opens the box, both sides
