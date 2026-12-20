@@ -161,7 +161,7 @@
           <p class="cl-hero-why-text">
             The move is speeding up now. One curve used by some privacy tools has an official
             warning about attacks using ordinary computers. AI labs also say they found weaknesses
-            but have not said where. Future quantum computers are another reason to prepare.
+            but have not said where. A separate concern is how powerful quantum computers could become.
           </p>
         </aside>
       </div>
@@ -216,8 +216,14 @@
             handshake. Loading another page can reuse that connection.
           </p>
           <p>
-            Quantum computers exist. A quantum attack on the first exchange would need a much
-            more capable one than any demonstrated so far. That is one reason to change.
+            <strong>Quantum computers exist today.</strong> You can run experiments on one through
+            the cloud. <strong>Q-Day</strong> means a machine can carry out a long calculation
+            reliably enough to break widely used public-key systems such as RSA or the
+            elliptic-curve exchange below. No one has publicly demonstrated that capability.
+            Repeating a short experiment a million times is different from keeping one long
+            calculation on track. AES encryption and SHA-256 hashing face different risks.
+          </p>
+          <p>
             Current warnings also concern attacks using ordinary computers. The post-quantum
             exchange uses a <em>different</em> hard problem. The attack against the first type
             of exchange does not automatically break the new one. Researchers still need to
@@ -282,8 +288,8 @@
             <p>
               <strong>Here is the part that matters.</strong> Everything an eavesdropper needs is
               in the two values above — they crossed the wire in the clear. The exchange relies on
-              a hard math problem to protect the secret. A large enough quantum computer could solve
-              that problem; no such machine has been built. The demo does not prove protection
+              a hard math problem to protect the secret. Solving it at this scale would require
+              a much larger, fault-tolerant quantum computer than any publicly demonstrated. The demo does not prove protection
               against attacks using ordinary computers.
             </p>
             <details class="learn-more">
@@ -429,7 +435,7 @@
             recording on a disk, and they keep the disk.
           </p>
           <p>
-            If a large enough quantum computer is built later, they go back to the disk. They use
+            If a quantum computer can later break that exchange, they return to the disk. They use
             it on the recorded public values to work out that afternoon's shared secret. They then
             use that secret to decrypt the conversation they already have. Nothing about that afternoon can
             be changed afterwards: the bytes are on their disk, and the decision about which

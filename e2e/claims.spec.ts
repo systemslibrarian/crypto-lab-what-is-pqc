@@ -556,7 +556,10 @@ test.describe("the brief's hard rules, as tests", () => {
     // Quantum computers exist. What does not exist is one big enough to undo
     // X25519, and the page has to say which it means.
     const text = await fullText(page)
-    expect(text).toContain('Quantum computers exist')
+    expect(text).toContain('Quantum computers exist today')
+    expect(text).toContain('Q-Day')
+    expect(text).toContain('No one has publicly demonstrated that capability')
+    expect(text).toContain('AES encryption and SHA-256 hashing face different risks')
     expect(text).not.toMatch(/computer that does not exist yet/i)
   })
 
