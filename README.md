@@ -251,7 +251,7 @@ directory so a crash cannot strand an inverted condition in a file that also hol
 
 ## Build & Verify
 
-**55 unit tests** across five files and **43 browser tests** across three Playwright projects.
+**55 unit tests** across five files and **46 browser tests** across three Playwright projects.
 
 **Known-answer tests, with their provenance kept separate** — because "pinned from the
 specification" and "reproduced from a validated implementation" are not the same evidence, and
@@ -273,6 +273,8 @@ Each of the eight disclosures is opened through its own `<summary>`, scanned, an
 all eight are scanned open at once; the shut state is scanned too, because it is the one every
 reader arrives at. Panel 3 is driven from the keyboard rather than by clicking, because its one
 defect was a keyboard defect that clicking could not see.
+Three keyboard-entry cases also check the skip link, notice-dismiss focus, the first
+exchange heading's clearance below the sticky header, and Tab reaching its run button.
 Beyond axe's WCAG A/AA rules it asserts axe's `incomplete` bucket, computes text contrast
 arithmetically (including inside `aria-hidden` subtrees, which both axe and the default walk
 skip), measures non-text contrast and generated content against a ratcheted baseline, and checks
