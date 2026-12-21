@@ -71,6 +71,19 @@ The beginner lesson now separates ML-KEM's shared-secret establishment, ML-DSA's
 
 Primary references are [FIPS 203](https://csrc.nist.gov/pubs/fips/203/final), [FIPS 204](https://csrc.nist.gov/pubs/fips/204/final), [FIPS 197](https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.197-upd1.pdf), [FIPS 180-4](https://csrc.nist.gov/pubs/fips/180-4/upd1/final), and [NIST's PQC FAQ](https://csrc.nist.gov/projects/post-quantum-cryptography/faqs). The supplied CEO Economy explainers on [ML-KEM and ML-DSA](https://ceoeconomy.com/article/lattice-post-quantum-cryptography-explained-ml-kem-ml-dsa) and [AES and SHA-2](https://ceoeconomy.com/article/aes-sha-symmetric-encryption-hashing-explained-quantum-grover) are labeled secondary reading, with standards and original research supporting the technical wording.
 
+### Verified DOI links
+
+The visible Further reading section lists these five standards: the two exchanges
+first, followed by glossary sources. DOI metadata and catalog identities were checked on **21 December
+2026 UTC**. This bibliographic check grants no new scientific reading or claim-review
+credit; [the verification record](docs/doi-verification.json) preserves that scope.
+
+- **Panel 1:** A. Langley, M. Hamburg and S. Turner. *Elliptic Curves for Security*. RFC 7748, RFC Editor, 2016. [doi:10.17487/RFC7748](https://doi.org/10.17487/RFC7748). Catalog CL18696.
+- **Panel 2:** National Institute of Standards and Technology (US). *Module-lattice-based key-encapsulation mechanism standard*. FIPS 203, 2024. [doi:10.6028/NIST.FIPS.203](https://doi.org/10.6028/NIST.FIPS.203). Catalog CL11489.
+- **Start-here glossary:** National Institute of Standards and Technology (US). *Module-lattice-based digital signature standard*. FIPS 204, 2024. [doi:10.6028/NIST.FIPS.204](https://doi.org/10.6028/NIST.FIPS.204). Catalog CL11488.
+- **Start-here glossary:** National Institute of Standards and Technology (US). *Advanced Encryption Standard (AES)*. FIPS 197, 2023 update. [doi:10.6028/NIST.FIPS.197-upd1](https://doi.org/10.6028/NIST.FIPS.197-upd1). Catalog CL11485. The catalog's year cell says 2001; this citation identifies the 2023 edition verified at NIST and Crossref.
+- **Start-here glossary:** National Institute of Standards and Technology (US). *Secure hash standard*. FIPS 180-4, 2015. [doi:10.6028/NIST.FIPS.180-4](https://doi.org/10.6028/NIST.FIPS.180-4). Catalog CL18621.
+
 ## Exhibits
 
 1. **Two people agree on a secret, in the open** — a real X25519 exchange. Rae and Dev each
