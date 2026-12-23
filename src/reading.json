@@ -69,14 +69,6 @@
     "note": "Estimates the quantum resources needed to compute elliptic-curve discrete logarithms, a measure of how large the machine in the page's Q-Day sentence would have to be for an elliptic-curve exchange like panel 1's."
   },
   {
-    "label": "Original Kyber paper",
-    "citation": "J. W. Bos, L. Ducas, E. Kiltz, T. Lepoint, V. Lyubashevsky, J. M. Schanck, P. Schwabe, G. Seiler and D. Stehlé. CRYSTALS – Kyber: A CCA-Secure Module-Lattice-Based KEM. IEEE European Symposium on Security and Privacy (EuroS&P), 2018.",
-    "doi": "10.1109/EuroSP.2018.00032",
-    "catalogId": "CL233",
-    "checkedUtc": "2026-12-23",
-    "note": "Introduces Kyber, post-quantum primitives built around a key-encapsulation mechanism and submitted to NIST's standardization effort; FIPS 203's ML-KEM, panel 2's exchange, is derived from it."
-  },
-  {
     "label": "Authenticated key exchange",
     "citation": "W. Diffie, P. C. van Oorschot and M. J. Wiener. Authentication and Authenticated Key Exchanges. Designs, Codes and Cryptography 2(2), 1992.",
     "doi": "10.1007/BF00124891",

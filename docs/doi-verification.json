@@ -137,30 +137,6 @@
       "note": "Title, year and first author match OpenAlex and the catalog row. OpenAlex has no abstract; the note rests on the title and the lab's own text."
     },
     {
-      "catalogId": "CL233",
-      "doi": "10.1109/EuroSP.2018.00032",
-      "title": "CRYSTALS - Kyber: A CCA-Secure Module-Lattice-Based KEM",
-      "authors": [
-        "Joppe W. Bos",
-        "Léo Ducas",
-        "Eike Kiltz",
-        "Tancrède Lepoint",
-        "Vadim Lyubashevsky",
-        "John M. Schanck",
-        "Peter Schwabe",
-        "Gregor Seiler",
-        "Damien Stehlé"
-      ],
-      "year": "2018",
-      "venue": "IEEE European Symposium on Security and Privacy (EuroS&P)",
-      "publisher": "IEEE",
-      "pages": "353-367",
-      "citation": "J. W. Bos, L. Ducas, E. Kiltz, T. Lepoint, V. Lyubashevsky, J. M. Schanck, P. Schwabe, G. Seiler and D. Stehlé. CRYSTALS – Kyber. IEEE European Symposium on Security and Privacy (EuroS&P), 2018.",
-      "checkedUtc": "2026-12-23",
-      "metadataSource": "https://api.openalex.org/works/doi:10.1109/EuroSP.2018.00032",
-      "note": "Title and first author match OpenAlex. The catalog row CL233 is the 2017 IACR ePrint version of the same paper and has no DOI; this DOI is the published EuroS&P 2018 version. The page cites the short title before the colon, as its FIPS 203 entry does, because the lab's brief keeps the word 'lattice' to one sentence on the page (checked in e2e/claims.spec.ts)."
-    },
-    {
       "catalogId": "CL15540",
       "doi": "10.1007/BF00124891",
       "title": "Authentication and authenticated key exchanges",
