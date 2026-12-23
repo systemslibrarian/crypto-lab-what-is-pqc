@@ -73,16 +73,12 @@ Primary references are [FIPS 203](https://csrc.nist.gov/pubs/fips/203/final), [F
 
 ### Verified DOI links
 
-The visible Further reading section lists these five standards: the two exchanges
+The five standards with a DOI open the [Further reading](#further-reading) list: the two exchanges
 first, followed by glossary sources. DOI metadata and catalog identities were checked on **21 December
 2026 UTC**. This bibliographic check grants no new scientific reading or claim-review
-credit; [the verification record](docs/doi-verification.json) preserves that scope.
-
-- **Panel 1:** A. Langley, M. Hamburg and S. Turner. *Elliptic Curves for Security*. RFC 7748, RFC Editor, 2016. [doi:10.17487/RFC7748](https://doi.org/10.17487/RFC7748). Catalog CL18696.
-- **Panel 2:** National Institute of Standards and Technology (US). *Module-lattice-based key-encapsulation mechanism standard*. FIPS 203, 2024. [doi:10.6028/NIST.FIPS.203](https://doi.org/10.6028/NIST.FIPS.203). Catalog CL11489.
-- **Start-here glossary:** National Institute of Standards and Technology (US). *Module-lattice-based digital signature standard*. FIPS 204, 2024. [doi:10.6028/NIST.FIPS.204](https://doi.org/10.6028/NIST.FIPS.204). Catalog CL11488.
-- **Start-here glossary:** National Institute of Standards and Technology (US). *Advanced Encryption Standard (AES)*. FIPS 197, 2023 update. [doi:10.6028/NIST.FIPS.197-upd1](https://doi.org/10.6028/NIST.FIPS.197-upd1). Catalog CL11485. The catalog's year cell says 2001; this citation identifies the 2023 edition verified at NIST and Crossref.
-- **Start-here glossary:** National Institute of Standards and Technology (US). *Secure hash standard*. FIPS 180-4, 2015. [doi:10.6028/NIST.FIPS.180-4](https://doi.org/10.6028/NIST.FIPS.180-4). Catalog CL18621.
+credit; [the verification record](docs/doi-verification.json) preserves that scope, with each
+standard's full title. For FIPS 197 the catalog's year cell says 2001; the citation identifies the
+2023 edition verified at NIST and Crossref.
 
 ## Exhibits
 
@@ -244,23 +240,37 @@ directory so a crash cannot strand an inverted condition in a file that also hol
 
 ## Further reading
 
-- [Curve status · Dec 2026](https://github.com/systemslibrarian/crypto-lab/blob/main/docs/curve-status-2026-12.md) — canonical notice, approved beginner wording, source links and verification notes. The in-page notice can be dismissed for the current page view; this link remains available.
-- [Chrome's December update][chrome] — CA-key scope and the recommendation to use old and new key methods together.
-- [Ethereum Foundation's BN254 warning][ef] — the official warning about a named curve used by some privacy tools.
-- [Anthropic and OpenAI's joint statement][joint] — no affected curve or algorithm named.
+<!-- BEGIN GENERATED FURTHER READING -->
 
-## Related Demos
+The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.
 
-| Lab | Why from here |
-|---|---|
-| [Shor](https://systemslibrarian.github.io/crypto-lab-shor/) | why the classical problem falls |
-| [Lattice Gentle](https://systemslibrarian.github.io/crypto-lab-lattice-gentle/) | the picture underneath, built by hand |
-| [KEM Trap](https://systemslibrarian.github.io/crypto-lab-kem-trap/) | the silent decapsulation failure, in depth |
-| [Harvest Timeline](https://systemslibrarian.github.io/crypto-lab-harvest-timeline/) | how long you have, as arithmetic |
-| [Harvest Vault](https://systemslibrarian.github.io/crypto-lab-harvest-vault/) | recorded now, read later, end to end |
-| [PQ Chooser](https://systemslibrarian.github.io/crypto-lab-pq-chooser/) | when you have to pick something |
-| [Kyber Vault](https://systemslibrarian.github.io/crypto-lab-kyber-vault/) | this same primitive, taken apart |
-| [Downgrade Wire](https://systemslibrarian.github.io/crypto-lab-downgrade-wire/) | what the larger handshake made possible |
+- **Panel 1.** A. Langley, M. Hamburg and S. Turner. Elliptic Curves for Security. RFC 7748, RFC Editor, 2016. [doi:10.17487/RFC7748](https://doi.org/10.17487/RFC7748). Section 6.1 describes the X25519 exchange used by the first panel.
+- **Panel 2.** National Institute of Standards and Technology (US). FIPS 203: ML-KEM, 2024. [doi:10.6028/NIST.FIPS.203](https://doi.org/10.6028/NIST.FIPS.203). The primary standard for shared-secret establishment.
+- **Start-here glossary.** National Institute of Standards and Technology (US). FIPS 204: ML-DSA, 2024. [doi:10.6028/NIST.FIPS.204](https://doi.org/10.6028/NIST.FIPS.204). The primary standard for the separate job of signing and verifying messages.
+- **Start-here glossary.** National Institute of Standards and Technology (US). FIPS 197: AES, updated 2023. [doi:10.6028/NIST.FIPS.197-upd1](https://doi.org/10.6028/NIST.FIPS.197-upd1). The encryption standard cited in the glossary.
+- **Start-here glossary.** National Institute of Standards and Technology (US). FIPS 180-4: secure hashes, 2015. [doi:10.6028/NIST.FIPS.180-4](https://doi.org/10.6028/NIST.FIPS.180-4). The standard for the digest functions described in the glossary.
+- **Questions and answers.** National Institute of Standards and Technology (US). [NIST's PQC FAQ](https://csrc.nist.gov/projects/post-quantum-cryptography/faqs). Additional explanation of the roles and quantum-attack considerations for symmetric cryptography.
+- **Overview article.** CEO Economy, 10 December 2026. [CEO Economy: ML-KEM and ML-DSA explained](https://ceoeconomy.com/article/lattice-post-quantum-cryptography-explained-ml-kem-ml-dsa). Secondary reading. The standards and original research above support the technical distinctions.
+- **Overview article.** CEO Economy, 10 December 2026. [CEO Economy: AES and SHA-2 explained](https://ceoeconomy.com/article/aes-sha-symmetric-encryption-hashing-explained-quantum-grover). Secondary reading. The standards and original research above support the technical distinctions.
+- **Curve status notice.** Shared Crypto Lab notice, reviewed 12 December 2026. [Curve status · Dec 2026](https://github.com/systemslibrarian/crypto-lab/blob/main/docs/curve-status-2026-12.md). The shared dated text, official notices and reported claims. These sources stay available after you dismiss the notice.
+- **Browser policy.** Chrome, 3 December 2026. [Chrome's December update](https://blog.google/security/keeping-https-connections-safe-in-chrome/). Why Chrome recommends old and new key methods together.
+- **Curve warning.** Ethereum Foundation, 6 December 2026. [Ethereum Foundation's BN254 warning](https://blog.ethereum.org/2026/12/06/bn254-security-warning). The named curve warning about attacks using ordinary computers.
+- **AI labs statement.** Anthropic and OpenAI, 5 December 2026. [Anthropic and OpenAI's joint statement](https://www.anthropic.com/news/joint-statement-cryptography). What the labs have said, and what they have not named.
+
+<!-- END GENERATED FURTHER READING -->
+
+## Related demos
+
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+- [Shor](https://systemslibrarian.github.io/crypto-lab-shor/)
+- [KEM Trap](https://systemslibrarian.github.io/crypto-lab-kem-trap/)
+- [Kyber Vault](https://systemslibrarian.github.io/crypto-lab-kyber-vault/)
+- [Harvest Timeline](https://systemslibrarian.github.io/crypto-lab-harvest-timeline/)
+- [Harvest Vault](https://systemslibrarian.github.io/crypto-lab-harvest-vault/)
+- [PQ Chooser](https://systemslibrarian.github.io/crypto-lab-pq-chooser/)
+
+<!-- END GENERATED RELATED DEMOS -->
 
 ## Build & Verify
 

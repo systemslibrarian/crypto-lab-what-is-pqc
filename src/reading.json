@@ -1,0 +1,124 @@
+[
+  {
+    "label": "Panel 1",
+    "citation": "A. Langley, M. Hamburg and S. Turner. Elliptic Curves for Security. RFC 7748, RFC Editor, 2016.",
+    "doi": "10.17487/RFC7748",
+    "officialSource": "https://www.rfc-editor.org/info/rfc7748",
+    "catalogId": "CL18696",
+    "checkedUtc": "2026-12-21",
+    "note": "Section 6.1 describes the X25519 exchange used by the first panel."
+  },
+  {
+    "label": "Panel 2",
+    "citation": "National Institute of Standards and Technology (US). FIPS 203: ML-KEM, 2024.",
+    "doi": "10.6028/NIST.FIPS.203",
+    "officialSource": "https://csrc.nist.gov/pubs/fips/203/final",
+    "catalogId": "CL11489",
+    "checkedUtc": "2026-12-21",
+    "note": "The primary standard for shared-secret establishment."
+  },
+  {
+    "label": "Start-here glossary",
+    "citation": "National Institute of Standards and Technology (US). FIPS 204: ML-DSA, 2024.",
+    "doi": "10.6028/NIST.FIPS.204",
+    "officialSource": "https://csrc.nist.gov/pubs/fips/204/final",
+    "catalogId": "CL11488",
+    "checkedUtc": "2026-12-21",
+    "note": "The primary standard for the separate job of signing and verifying messages."
+  },
+  {
+    "label": "Start-here glossary",
+    "citation": "National Institute of Standards and Technology (US). FIPS 197: AES, updated 2023.",
+    "doi": "10.6028/NIST.FIPS.197-upd1",
+    "officialSource": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.197-upd1.pdf",
+    "catalogId": "CL11485",
+    "checkedUtc": "2026-12-21",
+    "note": "The encryption standard cited in the glossary."
+  },
+  {
+    "label": "Start-here glossary",
+    "citation": "National Institute of Standards and Technology (US). FIPS 180-4: secure hashes, 2015.",
+    "doi": "10.6028/NIST.FIPS.180-4",
+    "officialSource": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final",
+    "catalogId": "CL18621",
+    "checkedUtc": "2026-12-21",
+    "note": "The standard for the digest functions described in the glossary."
+  },
+  {
+    "label": "Questions and answers",
+    "citation": "National Institute of Standards and Technology (US).",
+    "doi": null,
+    "officialSource": "https://csrc.nist.gov/projects/post-quantum-cryptography/faqs",
+    "linkLabel": "NIST's PQC FAQ",
+    "noDoiReason": "A project web page without a DOI.",
+    "catalogId": null,
+    "checkedUtc": "2026-12-12",
+    "note": "Additional explanation of the roles and quantum-attack considerations for symmetric cryptography."
+  },
+  {
+    "label": "Overview article",
+    "citation": "CEO Economy, 10 December 2026.",
+    "doi": null,
+    "officialSource": "https://ceoeconomy.com/article/lattice-post-quantum-cryptography-explained-ml-kem-ml-dsa",
+    "linkLabel": "CEO Economy: ML-KEM and ML-DSA explained",
+    "noDoiReason": "A web article without a DOI.",
+    "catalogId": null,
+    "checkedUtc": "2026-12-12",
+    "note": "Secondary reading. The standards and original research above support the technical distinctions."
+  },
+  {
+    "label": "Overview article",
+    "citation": "CEO Economy, 10 December 2026.",
+    "doi": null,
+    "officialSource": "https://ceoeconomy.com/article/aes-sha-symmetric-encryption-hashing-explained-quantum-grover",
+    "linkLabel": "CEO Economy: AES and SHA-2 explained",
+    "noDoiReason": "A web article without a DOI.",
+    "catalogId": null,
+    "checkedUtc": "2026-12-12",
+    "note": "Secondary reading. The standards and original research above support the technical distinctions."
+  },
+  {
+    "label": "Curve status notice",
+    "citation": "Shared Crypto Lab notice, reviewed 12 December 2026.",
+    "doi": null,
+    "officialSource": "https://github.com/systemslibrarian/crypto-lab/blob/main/docs/curve-status-2026-12.md",
+    "linkLabel": "Curve status · Dec 2026",
+    "noDoiReason": "A document in the Crypto Lab repository, without a DOI.",
+    "catalogId": null,
+    "checkedUtc": "2026-12-12",
+    "note": "The shared dated text, official notices and reported claims. These sources stay available after you dismiss the notice."
+  },
+  {
+    "label": "Browser policy",
+    "citation": "Chrome, 3 December 2026.",
+    "doi": null,
+    "officialSource": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+    "linkLabel": "Chrome's December update",
+    "noDoiReason": "A blog post without a DOI.",
+    "catalogId": null,
+    "checkedUtc": "2026-12-12",
+    "note": "Why Chrome recommends old and new key methods together."
+  },
+  {
+    "label": "Curve warning",
+    "citation": "Ethereum Foundation, 6 December 2026.",
+    "doi": null,
+    "officialSource": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
+    "linkLabel": "Ethereum Foundation's BN254 warning",
+    "noDoiReason": "A blog post without a DOI.",
+    "catalogId": null,
+    "checkedUtc": "2026-12-12",
+    "note": "The named curve warning about attacks using ordinary computers."
+  },
+  {
+    "label": "AI labs statement",
+    "citation": "Anthropic and OpenAI, 5 December 2026.",
+    "doi": null,
+    "officialSource": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "linkLabel": "Anthropic and OpenAI's joint statement",
+    "noDoiReason": "A public statement without a DOI.",
+    "catalogId": null,
+    "checkedUtc": "2026-12-12",
+    "note": "What the labs have said, and what they have not named."
+  }
+]

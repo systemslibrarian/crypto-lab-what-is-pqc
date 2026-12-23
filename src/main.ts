@@ -10,6 +10,7 @@ import { mount } from './ui/dom.js'
 import { createHarvestStrip } from './ui/harvestStrip.js'
 import { createOwnerPanel } from './ui/ownerPanel.js'
 import { createSizesPanel } from './ui/sizesPanel.js'
+import { trackExhibitStrip } from './ui/strip.js'
 
 /**
  * Wiring only. Every computation lives in src/exchange/ and every rendering
@@ -111,3 +112,5 @@ mount('pq-run').addEventListener('click', () => {
   renderComparison(state)
   breakPanel.reset(state.pqExchange, state.pqRun)
 })
+
+trackExhibitStrip()
