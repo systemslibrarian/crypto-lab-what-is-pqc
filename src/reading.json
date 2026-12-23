@@ -45,6 +45,62 @@
     "note": "The standard for the digest functions described in the glossary."
   },
   {
+    "label": "Original Curve25519 paper",
+    "citation": "D. J. Bernstein. Curve25519: New Diffie-Hellman Speed Records. Public Key Cryptography – PKC 2006, Springer, 2006.",
+    "doi": "10.1007/11745853_14",
+    "catalogId": "CL10186",
+    "checkedUtc": "2026-12-23",
+    "note": "Introduced Curve25519 for Diffie-Hellman key agreement, the curve behind the X25519 exchange that panel 1 runs."
+  },
+  {
+    "label": "Quantum attack behind panel 1",
+    "citation": "P. W. Shor. Algorithms for quantum computation: discrete logarithms and factoring. Proceedings of the 35th Annual Symposium on Foundations of Computer Science, IEEE, 1994.",
+    "doi": "10.1109/SFCS.1994.365700",
+    "catalogId": "CL18223",
+    "checkedUtc": "2026-12-23",
+    "note": "Gives quantum algorithms for discrete logarithms and factoring, two problems that several cryptosystems are built on: the quantum shortcut that panel 1 names and links rather than demonstrates."
+  },
+  {
+    "label": "Elliptic-curve cost estimate",
+    "citation": "M. Roetteler, M. Naehrig, K. M. Svore and K. Lauter. Quantum Resource Estimates for Computing Elliptic Curve Discrete Logarithms. Advances in Cryptology – ASIACRYPT 2017, Springer, 2017.",
+    "doi": "10.1007/978-3-319-70697-9_9",
+    "catalogId": "EP2017-0598",
+    "checkedUtc": "2026-12-23",
+    "note": "Estimates the quantum resources needed to compute elliptic-curve discrete logarithms, a measure of how large the machine in the page's Q-Day sentence would have to be for an elliptic-curve exchange like panel 1's."
+  },
+  {
+    "label": "Original Kyber paper",
+    "citation": "J. W. Bos, L. Ducas, E. Kiltz, T. Lepoint, V. Lyubashevsky, J. M. Schanck, P. Schwabe, G. Seiler and D. Stehlé. CRYSTALS – Kyber: A CCA-Secure Module-Lattice-Based KEM. IEEE European Symposium on Security and Privacy (EuroS&P), 2018.",
+    "doi": "10.1109/EuroSP.2018.00032",
+    "catalogId": "CL233",
+    "checkedUtc": "2026-12-23",
+    "note": "Introduces Kyber, post-quantum primitives built around a key-encapsulation mechanism and submitted to NIST's standardization effort; FIPS 203's ML-KEM, panel 2's exchange, is derived from it."
+  },
+  {
+    "label": "Authenticated key exchange",
+    "citation": "W. Diffie, P. C. van Oorschot and M. J. Wiener. Authentication and Authenticated Key Exchanges. Designs, Codes and Cryptography 2(2), 1992.",
+    "doi": "10.1007/BF00124891",
+    "catalogId": "CL15540",
+    "checkedUtc": "2026-12-23",
+    "note": "On authentication and authenticated key exchange: proving who is on the other end, the separate job that panel 4 says neither ML-KEM nor panel 1's exchange does on its own."
+  },
+  {
+    "label": "Recorded today, read later",
+    "citation": "M. Mosca. Cybersecurity in an Era with Quantum Computers: Will We Be Ready? IEEE Security & Privacy 16(5), 2018.",
+    "doi": "10.1109/MSP.2018.3761723",
+    "catalogId": "EP2015-1075",
+    "checkedUtc": "2026-12-23",
+    "note": "Bases the assessment of quantum risk on three quantities: how long information must stay secure, how long migration takes, and how long until quantum computers can break the security in use; the reasoning behind the page's advice on secrets that must stay confidential for years."
+  },
+  {
+    "label": "Overview of the field",
+    "citation": "D. J. Bernstein and T. Lange. Post-quantum cryptography. Nature 549, 2017.",
+    "doi": "10.1038/nature23461",
+    "catalogId": null,
+    "checkedUtc": "2026-12-23",
+    "note": "A review article on post-quantum cryptography in Nature, for a reader who wants the wider field beyond this page's two exchanges."
+  },
+  {
     "label": "Questions and answers",
     "citation": "National Institute of Standards and Technology (US).",
     "doi": null,

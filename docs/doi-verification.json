@@ -84,6 +84,132 @@
       "officialSource": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final",
       "crossrefSource": "https://api.crossref.org/works/10.6028/NIST.FIPS.180-4",
       "note": null
+    },
+    {
+      "catalogId": "CL10186",
+      "doi": "10.1007/11745853_14",
+      "title": "Curve25519: New Diffie-Hellman Speed Records",
+      "authors": [
+        "Daniel J. Bernstein"
+      ],
+      "year": "2006",
+      "venue": "Public Key Cryptography - PKC 2006 (Lecture Notes in Computer Science)",
+      "publisher": "Springer",
+      "pages": "207-228",
+      "citation": "D. J. Bernstein. Curve25519: New Diffie-Hellman Speed Records. Public Key Cryptography – PKC 2006, Springer, 2006.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/11745853_14",
+      "note": "Title, year and first author match OpenAlex and the catalog row. OpenAlex has no abstract; the note rests on the title and the lab's own text."
+    },
+    {
+      "catalogId": "CL18223",
+      "doi": "10.1109/SFCS.1994.365700",
+      "title": "Algorithms for quantum computation: discrete logarithms and factoring",
+      "authors": [
+        "Peter W. Shor"
+      ],
+      "year": "1994",
+      "venue": "Proceedings 35th Annual Symposium on Foundations of Computer Science",
+      "publisher": "IEEE",
+      "pages": "124-134",
+      "citation": "P. W. Shor. Algorithms for quantum computation: discrete logarithms and factoring. Proceedings of the 35th Annual Symposium on Foundations of Computer Science, IEEE, 1994.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1109/SFCS.1994.365700",
+      "note": "Title and first author match OpenAlex and the catalog row. OpenAlex gives publication_year 2002, its date for the IEEE Xplore record; the proceedings are those of the 35th FOCS, 1994, the year the catalog row gives. Chosen over the 1997 SIAM Journal on Computing version (10.1137/S0097539795293172) because that title contains a word the lab's brief keeps off the page."
+    },
+    {
+      "catalogId": "EP2017-0598",
+      "doi": "10.1007/978-3-319-70697-9_9",
+      "title": "Quantum Resource Estimates for Computing Elliptic Curve Discrete Logarithms",
+      "authors": [
+        "Martin Roetteler",
+        "Michael Naehrig",
+        "Krysta M. Svore",
+        "Kristin E. Lauter"
+      ],
+      "year": "2017",
+      "venue": "Advances in Cryptology - ASIACRYPT 2017 (Lecture Notes in Computer Science)",
+      "publisher": "Springer",
+      "pages": "241-270",
+      "citation": "M. Roetteler, M. Naehrig, K. M. Svore and K. Lauter. Quantum Resource Estimates for Computing Elliptic Curve Discrete Logarithms. Advances in Cryptology – ASIACRYPT 2017, Springer, 2017.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/978-3-319-70697-9_9",
+      "note": "Title, year and first author match OpenAlex and the catalog row. OpenAlex has no abstract; the note rests on the title and the lab's own text."
+    },
+    {
+      "catalogId": "CL233",
+      "doi": "10.1109/EuroSP.2018.00032",
+      "title": "CRYSTALS - Kyber: A CCA-Secure Module-Lattice-Based KEM",
+      "authors": [
+        "Joppe W. Bos",
+        "Léo Ducas",
+        "Eike Kiltz",
+        "Tancrède Lepoint",
+        "Vadim Lyubashevsky",
+        "John M. Schanck",
+        "Peter Schwabe",
+        "Gregor Seiler",
+        "Damien Stehlé"
+      ],
+      "year": "2018",
+      "venue": "IEEE European Symposium on Security and Privacy (EuroS&P)",
+      "publisher": "IEEE",
+      "pages": "353-367",
+      "citation": "J. W. Bos, L. Ducas, E. Kiltz, T. Lepoint, V. Lyubashevsky, J. M. Schanck, P. Schwabe, G. Seiler and D. Stehlé. CRYSTALS – Kyber. IEEE European Symposium on Security and Privacy (EuroS&P), 2018.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1109/EuroSP.2018.00032",
+      "note": "Title and first author match OpenAlex. The catalog row CL233 is the 2017 IACR ePrint version of the same paper and has no DOI; this DOI is the published EuroS&P 2018 version. The page cites the short title before the colon, as its FIPS 203 entry does, because the lab's brief keeps the word 'lattice' to one sentence on the page (checked in e2e/claims.spec.ts)."
+    },
+    {
+      "catalogId": "CL15540",
+      "doi": "10.1007/BF00124891",
+      "title": "Authentication and authenticated key exchanges",
+      "authors": [
+        "Whitfield Diffie",
+        "Paul C. van Oorschot",
+        "Michael J. Wiener"
+      ],
+      "year": "1992",
+      "venue": "Designs, Codes and Cryptography 2(2)",
+      "publisher": "Springer",
+      "pages": "107-125",
+      "citation": "W. Diffie, P. C. van Oorschot and M. J. Wiener. Authentication and Authenticated Key Exchanges. Designs, Codes and Cryptography 2(2), 1992.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/BF00124891",
+      "note": "Title, year and first author match OpenAlex and the catalog row. OpenAlex has no abstract; the note rests on the title and the lab's own text."
+    },
+    {
+      "catalogId": "EP2015-1075",
+      "doi": "10.1109/MSP.2018.3761723",
+      "title": "Cybersecurity in an Era with Quantum Computers: Will We Be Ready?",
+      "authors": [
+        "Michele Mosca"
+      ],
+      "year": "2018",
+      "venue": "IEEE Security & Privacy 16(5)",
+      "publisher": "IEEE",
+      "pages": "38-41",
+      "citation": "M. Mosca. Cybersecurity in an Era with Quantum Computers: Will We Be Ready? IEEE Security & Privacy 16(5), 2018.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1109/MSP.2018.3761723",
+      "note": "Title and first author match OpenAlex and the catalog row. The catalog row gives 2015, the year of its IACR ePrint version; OpenAlex and the published article give 2018."
+    },
+    {
+      "catalogId": null,
+      "doi": "10.1038/nature23461",
+      "title": "Post-quantum cryptography",
+      "authors": [
+        "Daniel J. Bernstein",
+        "Tanja Lange"
+      ],
+      "year": "2017",
+      "venue": "Nature 549(7671)",
+      "publisher": "Nature Portfolio",
+      "pages": "188-194",
+      "citation": "D. J. Bernstein and T. Lange. Post-quantum cryptography. Nature 549, 2017.",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1038/nature23461",
+      "note": "Not linked to a catalog row: the catalog's EP2017-0314 (IACR ePrint, no DOI, same authors and year) carries a longer title, 'Post-quantum cryptography---dealing with the fallout of physics success'. OpenAlex has no abstract; the note rests on the title, the venue and the lab's own text."
     }
   ]
 }
