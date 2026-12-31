@@ -5,10 +5,12 @@ suite's way in to post-quantum cryptography, for someone who has never met any.
 
 ## Curve status · Dec 2026
 
-Reviewed **12 December 2026**. This is news about rules and warnings. No attack method has been published in these announcements.
+Reviewed **31 December 2026**. This is news about rules and warnings. No attack method has been published in these announcements.
 
 **OFFICIAL ACTION**
 
+- **Five U.S. agencies · 30 December:** A new list says what to replace first. **Fix right away:** DSA (an older way to sign messages), some old Diffie–Hellman groups (used to agree on keys) and **pairing-based cryptography** (used by some privacy tools). **Replace soon:** most smaller curves, such as P-256 and Ed25519. The list gives no attack method. [Statement](https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography)
+- **NIST · 30 December:** NIST sets U.S. government rules for cryptography, and it published new dates. Curves smaller than 384 bits are **being phased out now**. After **2027** they may only be used to check or open things that were already protected. RSA, P-384 and P-521 start to be phased out after **2028**. NIST plans to stop allowing these older public-key methods after **2032**. [NIST dates](https://csrc.nist.gov/projects/crypto-transitions)
 - **NSA · 2 December:** The U.S. government wants its National Security Systems to move to post-quantum protection sooner. Its checklist flags curves other than **P-384 and P-521** when used to agree on keys or sign messages. It also flags other methods. The two exceptions do not make those curves post-quantum. It names **RSA-3072 or P-384** for temporary use at the top of a trust chain. [NSA][nsa] · [checklist][nsa-pdf]
 - **Chrome · 3 December, clarified 11 December:** A certificate authority, or **CA**, helps a browser check who runs a website. From **15 March 2027**, Chrome plans to reject a website's trust chain if any CA in it uses **P-256**. This includes middle links in the chain. The rule applies to chains ending in Chrome's own root list. Affected sites will show a full-page warning. A website's own P-256 key is not blocked by this rule, though Chrome asks sites to change it. Private trust lists are excluded. A replacement chain must use other CA keys. Chrome prefers keys that meet the government's CNSA 1.0 rules. It recommends a **hybrid: old and new methods together** (X25519MLKEM768). It plans a new kind of certificate, called MTC, for early 2027. It names no specific finding behind this rule. [Chrome][chrome] · [scope][chrome-scope]
 - **Ethereum Foundation · 6 December:** It warns that **BN254**, a curve used by some privacy tools, should be treated as insecure even without quantum computers. It gives no attack method, cost, or security level. It says Ethereum's main network and ordinary wallets are unaffected. [Warning][ef]
@@ -19,7 +21,7 @@ The **New York Times** reported a weakness in a weaker form of curve cryptograph
 
 **NOT NAMED**
 
-On **5 December**, **Anthropic and OpenAI** said tests of unreleased models found weaknesses in some internet cryptography. They did not name an affected curve or method. **secp256k1 and BLS12-381 are not named as affected curves in that statement or the Ethereum warning.** Not named does not mean proven protection. [Joint statement][joint]
+On **5 December**, **Anthropic and OpenAI** said tests of unreleased models found weaknesses in some internet cryptography. They did not name an affected curve or method. **secp256k1 and BLS12-381 are not named as affected curves in that statement or the Ethereum warning.** The 30 December list does not name them either, but it covers the groups that they belong to. Not named does not mean proven protection. [Joint statement][joint]
 
 ## What It Is
 
@@ -258,7 +260,7 @@ The research papers and specifications behind this lab: where each construction 
 - **Questions and answers.** National Institute of Standards and Technology (US). [NIST's PQC FAQ](https://csrc.nist.gov/projects/post-quantum-cryptography/faqs). Additional explanation of the roles and quantum-attack considerations for symmetric cryptography.
 - **Overview article.** CEO Economy, 10 December 2026. [CEO Economy: ML-KEM and ML-DSA explained](https://ceoeconomy.com/article/lattice-post-quantum-cryptography-explained-ml-kem-ml-dsa). Secondary reading. The standards and original research above support the technical distinctions.
 - **Overview article.** CEO Economy, 10 December 2026. [CEO Economy: AES and SHA-2 explained](https://ceoeconomy.com/article/aes-sha-symmetric-encryption-hashing-explained-quantum-grover). Secondary reading. The standards and original research above support the technical distinctions.
-- **Curve status notice.** Shared Crypto Lab notice, reviewed 12 December 2026. [Curve status · Dec 2026](https://github.com/systemslibrarian/crypto-lab/blob/main/docs/curve-status-2026-12.md). The shared dated text, official notices and reported claims. These sources stay available after you dismiss the notice.
+- **Curve status notice.** Shared Crypto Lab notice, reviewed 31 December 2026. [Curve status · Dec 2026](https://github.com/systemslibrarian/crypto-lab/blob/main/docs/curve-status-2026-12.md). The shared dated text, official notices and reported claims. These sources stay available after you dismiss the notice.
 - **Browser policy.** Chrome, 3 December 2026. [Chrome's December update](https://blog.google/security/keeping-https-connections-safe-in-chrome/). Why Chrome recommends old and new key methods together.
 - **Curve warning.** Ethereum Foundation, 6 December 2026. [Ethereum Foundation's BN254 warning](https://blog.ethereum.org/2026/12/06/bn254-security-warning). The named curve warning about attacks using ordinary computers.
 - **AI labs statement.** Anthropic and OpenAI, 5 December 2026. [Anthropic and OpenAI's joint statement](https://www.anthropic.com/news/joint-statement-cryptography). What the labs have said, and what they have not named.
